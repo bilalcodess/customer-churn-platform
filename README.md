@@ -8,7 +8,7 @@
 
 A production-grade machine learning platform designed to predict customer churn, explain the underlying risk factors using SHAP, and calculate the business ROI of proactive retention campaigns.
 
-**[🔗 Live Demo (Streamlit Cloud)](https://customer-churn-platform.streamlit.app)** *(Replace this with your final Streamlit URL)*
+**[🔗 Live Demo (Streamlit Cloud)](https://customer-churn-platform-hogfygsqd2myyq3g3jqewr.streamlit.app/)**
 
 ---
 
